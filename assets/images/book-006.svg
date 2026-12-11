@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-label="Cover of SEO Foundations: Rank Higher on Google by Omar Farouk">
+  <defs>
+    <linearGradient id="g-book-006" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#042f2e"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g-book-006)"/>
+  <circle cx="520" cy="80" r="150" fill="#ffffff" opacity="0.05"/>
+  <circle cx="60" cy="830" r="130" fill="#ffffff" opacity="0.05"/>
+  <text x="300" y="78" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="6" fill="#d4af37">EBOOKHUB</text>
+  <line x1="230" y1="102" x2="370" y2="102" stroke="#d4af37" stroke-width="2"/>
+  <text x="300" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#5eead4">DIGITAL MARKETING</text>
+  <line x1="270" y1="185" x2="330" y2="185" stroke="#5eead4" stroke-width="1.5" opacity="0.7"/>
+  <text x="300" y="280" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#ffffff">SEO Foundations</text><text x="300" y="328" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#ffffff">Rank Higher on</text><text x="300" y="375" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="#ffffff">Google</text>
+  <line x1="260" y1="440" x2="340" y2="440" stroke="#d4af37" stroke-width="2"/>
+  <text x="300" y="468" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="#f3f4f6">Omar Farouk</text>
+  <g fill="none" stroke="#5eead4" stroke-width="3" opacity="0.55"><path d="M180 780 A120 120 0 0 1 420 780"/><path d="M215 780 A85 85 0 0 1 385 780"/><path d="M250 780 A50 50 0 0 1 350 780"/></g><circle cx="300" cy="780" r="7" fill="#5eead4" opacity="0.8"/>
+  <text x="300" y="862" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4" fill="#e5e7eb" opacity="0.85">EBOOK &#183; PDF</text>
+</svg>

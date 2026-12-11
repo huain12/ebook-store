@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-label="Cover of Machine Learning for Beginners by David Chen">
+  <defs>
+    <linearGradient id="g-book-002" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#g-book-002)"/>
+  <circle cx="520" cy="80" r="150" fill="#ffffff" opacity="0.05"/>
+  <circle cx="60" cy="830" r="130" fill="#ffffff" opacity="0.05"/>
+  <text x="300" y="78" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="6" fill="#d4af37">EBOOKHUB</text>
+  <line x1="230" y1="102" x2="370" y2="102" stroke="#d4af37" stroke-width="2"/>
+  <text x="300" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3" fill="#c4b5fd">AI &amp; TECHNOLOGY</text>
+  <line x1="270" y1="185" x2="330" y2="185" stroke="#c4b5fd" stroke-width="1.5" opacity="0.7"/>
+  <text x="300" y="301" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="bold" fill="#ffffff">Machine Learning</text><text x="300" y="356" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="bold" fill="#ffffff">for Beginners</text>
+  <line x1="260" y1="428" x2="340" y2="428" stroke="#d4af37" stroke-width="2"/>
+  <text x="300" y="456" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="#f3f4f6">David Chen</text>
+  <g fill="none" stroke="#c4b5fd" stroke-width="3" opacity="0.55"><circle cx="300" cy="690" r="26"/><circle cx="210" cy="760" r="18"/><circle cx="395" cy="760" r="18"/><line x1="300" y1="716" x2="210" y2="742"/><line x1="300" y1="716" x2="395" y2="742"/></g><circle cx="300" cy="690" r="6" fill="#c4b5fd" opacity="0.8"/><circle cx="210" cy="760" r="5" fill="#c4b5fd" opacity="0.8"/><circle cx="395" cy="760" r="5" fill="#c4b5fd" opacity="0.8"/>
+  <text x="300" y="862" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4" fill="#e5e7eb" opacity="0.85">EBOOK &#183; PDF</text>
+</svg>

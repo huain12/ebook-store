@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="EbookHub — Discover Knowledge. Unlock Your Potential.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1080" cy="80" r="220" fill="#ffffff" opacity="0.05"/>
+  <circle cx="120" cy="560" r="180" fill="#ffffff" opacity="0.05"/>
+  <text x="80" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="8" fill="#d4af37">EBOOKHUB</text>
+  <line x1="80" y1="180" x2="260" y2="180" stroke="#d4af37" stroke-width="3"/>
+  <text x="80" y="310" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="bold" fill="#ffffff">Discover Knowledge.</text>
+  <text x="80" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="bold" fill="#d4af37">Unlock Your Potential.</text>
+  <text x="80" y="480" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#c3cede">Affordable digital ebooks — 24 titles across 12 categories.</text>
+  <text x="80" y="560" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2" fill="#9aa7bd">EBOOKHUB &#183; INSTANT PDF DELIVERY VIA GUMROAD</text>
+</svg>
