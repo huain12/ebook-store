@@ -5,7 +5,7 @@ A premium, mobile-first static ebook marketplace. HTML5 + CSS3 + vanilla JavaScr
 - **Store:** EbookHub — “Discover Knowledge. Unlock Your Potential.”
 - **Catalogue:** 24 ebooks across 12 categories, prices $4.99–$12.99 (USD)
 - **Payments:** Gumroad (hosted checkout + automatic PDF delivery)
-- **Contact:** huain324@gmail.com
+- **Contact:** support@example.com
 
 ## Current status
 
