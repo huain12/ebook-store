@@ -1,4 +1,5 @@
 # EbookHub — Digital Ebook Store
+Live Website: https://huain12.github.io/ebook-store/
 
 A premium, mobile-first static ebook marketplace. HTML5 + CSS3 + vanilla JavaScript only — no frameworks, no build step, no backend. Ready for GitHub Pages.
 
